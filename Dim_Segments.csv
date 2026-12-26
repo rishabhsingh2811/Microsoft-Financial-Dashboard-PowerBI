@@ -1,0 +1,4 @@
+Segment_ID,Segment_Name,Core_Products,Primary_Growth_Driver,Segment_Color
+SEG-IC,Intelligent Cloud,"Azure, SQL Server, GitHub",AI & Cloud Infrastructure,#00A4EF
+SEG-PBP,Productivity & Business Processes,"Office 365, LinkedIn, Dynamics",Copilot & Enterprise SaaS,#7FBA00
+SEG-MPC,More Personal Computing,"Windows, Xbox, Surface, Bing",Gaming & Search Ads,#F25022
